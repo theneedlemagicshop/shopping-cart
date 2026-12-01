@@ -1,6 +1,30 @@
 const products = [
 
     {
+    id: 86,
+    name: "Crochet Christmas Tree",
+    categories: ["Home Decor"],
+    price: 899 , // Cost price: ₹500 (750)
+    image: "images/image86.png"
+}, 
+
+   {
+    id: 85,
+    name: "Crochet Snowflake",
+    categories: ["Home Decor"],
+    price: 899 , // Cost price: ₹500 (750)
+    image: "images/image85.png"
+}, 
+
+    {
+    id: 84,
+    name: "Crochet Wreath",
+    categories: ["Home Decor"],
+    price: 899 , // Cost price: ₹500 (750)
+    image: "images/image84.png"
+},
+
+    {
     id: 83,
     name: "Crochet Mesh Stitch Sweater",
     categories: ["Clothing"],
@@ -685,6 +709,18 @@ const products = [
 ];
 
 const productVideos = {
+    
+    86: [
+        "https://youtu.be/8UWeW6AaPDc?si=itxbWgynfYfxRiqE"
+    ],
+    
+    85: [
+        "https://youtu.be/H3BJCxfUd-g?si=5nNpDEru--g5TtB2"
+    ],
+    
+    84: [
+        "https://youtu.be/4cVrD0Sm-0U?si=o14EQOSKu4nceuXn"
+    ],
 
     83: [
         "https://youtu.be/PZ1SXdO8o6I?si=Hi-gBUehfdYZhNCM"
