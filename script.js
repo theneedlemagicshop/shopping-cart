@@ -1,5 +1,13 @@
 const products = [
 
+{
+    id: 87,
+    name: "Crochet Mini Stars (Set of 6)",
+    categories: ["Home Decor"],
+    price: 299 , // Cost price: ₹10 x 6 = 60 (210)
+    image: "images/image86.png.PNG"
+}, 
+    
     {
     id: 86,
     name: "Crochet Christmas Tree",
@@ -709,6 +717,10 @@ const products = [
 ];
 
 const productVideos = {
+    
+    87: [
+        "https://youtu.be/1tuzmLRo3GQ?si=Q1g3lPKAeDVAgrAl"
+    ],
     
     86: [
         "https://youtu.be/8UWeW6AaPDc?si=itxbWgynfYfxRiqE"
