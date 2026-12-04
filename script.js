@@ -5,7 +5,7 @@ const products = [
     name: "Crochet Christmas Tree",
     categories: ["Home Decor"],
     price: 899 , // Cost price: ₹500 (750)
-    image: "images/image86.png"
+    image: "images/image86.png.PNG"
 }, 
 
    {
@@ -13,7 +13,7 @@ const products = [
     name: "Crochet Snowflake",
     categories: ["Home Decor"],
     price: 899 , // Cost price: ₹500 (750)
-    image: "images/image85.png"
+    image: "images/image85.png.PNG"
 }, 
 
     {
@@ -21,7 +21,7 @@ const products = [
     name: "Crochet Wreath",
     categories: ["Home Decor"],
     price: 899 , // Cost price: ₹500 (750)
-    image: "images/image84.png"
+    image: "images/image84.png.PNG"
 },
 
     {
